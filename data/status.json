@@ -1,40 +1,40 @@
 {
- "run_utc": "2026-12-03T13:26:06.374448Z",
+ "run_utc": "2026-12-04T19:43:56.221296Z",
  "sources": {
   "fwc-snook": {
    "ok": true,
    "bytes": 196062,
-   "sha256": "cffdc38216aae7bf"
+   "sha256": "65ac396639b78740"
   },
   "fwc-groupers": {
    "ok": true,
    "bytes": 248639,
-   "sha256": "42eae66d1408f51b"
+   "sha256": "09b44ba43030cfcb"
   },
   "fwc-snappers": {
    "ok": true,
    "bytes": 225319,
-   "sha256": "be4ea3f8faebd314"
+   "sha256": "7887da2f6ff868ea"
   },
   "fwc-shellfish": {
    "ok": true,
    "bytes": 220742,
-   "sha256": "6287c59d1c294324"
+   "sha256": "2edd9b062c0c6b0a"
   },
   "fwc-sea-shells": {
    "ok": true,
    "bytes": 163303,
-   "sha256": "4aff920fd50804ae"
+   "sha256": "2900a47ea06eace7"
   },
   "fwc-unregulated": {
    "ok": true,
    "bytes": 166881,
-   "sha256": "3586e56f9308b46b"
+   "sha256": "0384b5861b992bc3"
   },
   "fwc-index": {
    "ok": true,
    "bytes": 200654,
-   "sha256": "8955515f125951a3"
+   "sha256": "77e7643f8df381f5"
   },
   "gulfcouncil-layer-list": {
    "ok": true,
@@ -58,8 +58,8 @@
   },
   "fdacs-service-list": {
    "ok": true,
-   "bytes": 34890,
-   "sha256": "6bb4c6647453edc3"
+   "bytes": 34488,
+   "sha256": "30f2f7df2eab6666"
   },
   "fdacs-admin-closed": {
    "ok": true,
@@ -73,8 +73,8 @@
   },
   "fdacs-temp-closures": {
    "ok": true,
-   "bytes": 4706587,
-   "sha256": "040a646829e1cebf"
+   "bytes": 4706581,
+   "sha256": "f16fa1d0042b63d0"
   }
  },
  "species": {}
