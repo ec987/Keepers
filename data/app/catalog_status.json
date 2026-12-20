@@ -1,5 +1,5 @@
 {
- "run_utc": "2026-12-19T15:54:59.379106Z",
+ "run_utc": "2026-12-20T16:12:18.807249Z",
  "species": {
   "snook": {
    "ok": true,
@@ -74,8 +74,10 @@
    "missing": []
   },
   "gag": {
-   "ok": true,
-   "missing": []
+   "ok": false,
+   "missing": [
+    "Open September 1-30, 2026."
+   ]
   },
   "black-grouper": {
    "ok": true,
