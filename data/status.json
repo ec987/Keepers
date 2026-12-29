@@ -1,40 +1,40 @@
 {
- "run_utc": "2026-12-28T21:30:00.874406Z",
+ "run_utc": "2026-12-29T18:50:27.728534Z",
  "sources": {
   "fwc-snook": {
    "ok": true,
    "bytes": 195950,
-   "sha256": "3edbe3047f516318"
+   "sha256": "05c2c9b0bcd425d6"
   },
   "fwc-groupers": {
    "ok": true,
    "bytes": 247306,
-   "sha256": "6f79b630716293b8"
+   "sha256": "01038b4939848333"
   },
   "fwc-snappers": {
    "ok": true,
    "bytes": 225319,
-   "sha256": "770dab8d36adf16b"
+   "sha256": "d317fee9ff0dd9f2"
   },
   "fwc-shellfish": {
    "ok": true,
    "bytes": 220742,
-   "sha256": "98c13009c66c37a3"
+   "sha256": "2e14fb3bada32b4c"
   },
   "fwc-sea-shells": {
    "ok": true,
    "bytes": 163303,
-   "sha256": "7f902e0241ad48a7"
+   "sha256": "47f528af85d5b1d2"
   },
   "fwc-unregulated": {
    "ok": true,
    "bytes": 166881,
-   "sha256": "eeab75eda8a28ad1"
+   "sha256": "efeb078a26db924a"
   },
   "fwc-index": {
    "ok": true,
    "bytes": 200654,
-   "sha256": "161e2279ddd3094e"
+   "sha256": "d7475669f8e46cf0"
   },
   "gulfcouncil-layer-list": {
    "ok": true,
